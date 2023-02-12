@@ -8,8 +8,9 @@ No, lo que se hace al escribir pruebas es gestionar el riesgo ya que los problem
 
 ## Escenarios de gestión de riesgo
 
-**Static analysis**: runs in your editor. Find typos, incorrect function calls, autocomplete code.
-**Unit test**: take a few seconds to verify your code does what you think it does.
-**Integration tests**: take a few minutes to validate your system works. May catch fun edge cases.
-**Code review**: takes a few hours to validate you're following standard norms and practices of your team.
-**QA**: takes a few hours or days to ensure everything works together as expected.
+**Static analysis**: runs in your editor. Find typos, incorrect function calls, and autocomplete code.  
+**Unit test**: take a few seconds to verify your code does what you think it does.  
+**Integration tests**: take a few minutes to validate your system works. May catch fun edge cases.  
+**Code review**: takes a few hours to validate you're following the standard norms and practices of your team.  
+**QA**: takes a few hours or days to ensure everything works together as expected.  
+
